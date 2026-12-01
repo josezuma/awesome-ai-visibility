@@ -155,6 +155,7 @@
 - [ChatGPT Browse Analytics](https://analytics.openai.com) - OpenAI's analytics for cited publishers.
 - [Brand24](https://brand24.com) - Social listening platform expanding to AI citation monitoring.
 - [Mention](https://mention.com) - Brand mention tracking across web and AI search.
+- [Fenn.sh](https://fenn.sh) - Checks whether ChatGPT, Claude, Gemini, Perplexity and Grok recommend a business for buyer-style questions, which competitors they name instead, and which sources they cite.
 
 ## Open Source Projects
 
