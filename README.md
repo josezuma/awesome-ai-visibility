@@ -98,6 +98,7 @@
 - [Google-Extended Documentation](https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers) - Google's AI training crawler documentation.
 - [PerplexityBot Documentation](https://docs.perplexity.ai) - Perplexity AI's crawler documentation.
 - [Bytespider (ByteDance)](https://www.bytedance.com) - ByteDance's AI training crawler.
+- [AnswerIndex](https://answerindex.org) - Census of AI crawler blocking in robots.txt and llms.txt adoption across the Tranco top 10,000 sites, with open CC BY 4.0 datasets and a free AI crawler checker.
 
 ## llms.txt Tools & Resources
 
