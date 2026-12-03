@@ -106,6 +106,7 @@
 - [llmstxt Generator](https://github.com/josezuma/llmstxt-gen) - CLI tool to generate llms.txt from any website (npx llmstxt-gen).
 - [LLM.txt Validator](https://github.com) - Validate your llms.txt against the official spec.
 - [Awesome llms.txt](https://github.com) - Curated list of notable llms.txt implementations.
+- - [The Cited Brand Tools](https://tools.thecitedbrand.com/) - Free llms.txt generator and validator, AI crawler checker, and schema markup generator for AI search visibility.
 
 ## Agent Skills for GEO
 
@@ -131,6 +132,7 @@
 - [HowTo Schema Generator](https://www.google.com) - Generate HowTo schema for step-by-step content.
 - [Article Schema Guide](https://developers.google.com/search/docs/appearance/structured-data/article) - Google's article schema documentation.
 - [Organization Schema Guide](https://developers.google.com/search/docs/appearance/structured-data/organization) - Google's organization schema documentation.
+- - [The Cited Brand Tools](https://tools.thecitedbrand.com/) - Free llms.txt generator and validator, AI crawler checker, and schema markup generator for AI search visibility.
 
 ## Research & Papers
 
