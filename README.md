@@ -118,6 +118,7 @@
 
 ## MCP Servers for AI Visibility
 
+- [geo-audit](https://github.com/mghco/geo-audit) - Zero-dependency Python CLI, Auto-Fixer, stdio MCP server, Agent Skill & GitHub Action for 6-pillar (100-point) GEO & AI Search Readiness audits (16 AI crawlers, `llms.txt`, JSON-LD, SSR, E-E-A-T).
 - [MCP GEO](https://github.com/josezuma/mcp-geo) - MCP server exposing GEO audit tools (llms.txt, robots.txt, schema validation).
 - [MCP Web Research](https://github.com) - MCP server for web research and content analysis.
 - [MCP SEO Tools](https://github.com) - MCP server with SEO analysis capabilities for AI agents.
