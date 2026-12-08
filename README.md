@@ -81,6 +81,7 @@
 - [Frase.io](https://www.frase.io) - AI content optimizer that targets AI-generated answer snippets.
 - [Clearscope](https://www.clearscope.io) - Content relevance platform with AI search capabilities.
 - [MarketMuse](https://www.marketmuse.com) - AI content planning and optimization platform.
+- [AlphaDrama](https://www.getalphadrama.com) - AI studio that turns stories/scripts into vertical 9:16 short dramas with the same locked characters across episodes, 9 native languages, one-click Autopilot; Seedance 2.5 30s $2.50-$3.33, plans from $19/mo (checked Dec 2026).
 
 ### Crawling & Discovery
 
