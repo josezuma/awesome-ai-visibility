@@ -109,6 +109,7 @@
 
 ## Agent Skills for GEO
 
+- [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - Open-source Claude Code plugin for checking website crawlability, page structure and structured data for AI search.
 - [GEO Audit Skill](https://github.com/josezuma/geo-audit-skill) - Agent skill that audits any URL for AI-search readiness (llms.txt, robots.txt, schema, citability).
 - [Repo Visibility Skill](https://github.com/josezuma/repo-visibility-skill) - Agent skill that audits GitHub repos for AI discoverability.
 - [Schema-for-AI Skill](https://github.com/josezuma/schema-for-ai) - Agent skill providing annotated JSON-LD templates for AI search.
