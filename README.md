@@ -104,6 +104,7 @@
 - [llmstxt.org](https://llmstxt.org) - Official specification for the llms.txt standard.
 - [llms-txt Directory](https://llmstxt.directory) - Community directory of llms.txt files.
 - [llmstxt Generator](https://github.com/josezuma/llmstxt-gen) - CLI tool to generate llms.txt from any website (npx llmstxt-gen).
+- [llms.txt Checker (AI Seller Lab)](https://aisellerlab.com/tools/llms-txt-checker/) - Free browser tool that checks if a site's llms.txt exists, follows the llmstxt.org format and whether its links open.
 - [LLM.txt Validator](https://github.com) - Validate your llms.txt against the official spec.
 - [Awesome llms.txt](https://github.com) - Curated list of notable llms.txt implementations.
 
