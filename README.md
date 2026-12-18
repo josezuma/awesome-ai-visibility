@@ -74,6 +74,7 @@
 - [BrightLocal AI Citation Tracker](https://www.brightlocal.com) - Track business citations across AI search results.
 - [Semrush AI Search Visibility](https://www.semrush.com) - AI-powered search visibility analysis.
 - [Authoritas GEO Tool](https://authoritas.com) - Generative engine optimization tracking and analysis.
+- [LLMMonitor](https://llmmonitor.io) - Tracks brand mentions, citations and sentiment across ChatGPT, Claude, Gemini, Google AI Mode and Microsoft Copilot, with competitor share of voice.
 
 ### Content Optimization
 
