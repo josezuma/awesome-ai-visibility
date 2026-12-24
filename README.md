@@ -172,6 +172,7 @@
 
 ## Newsletters & Blogs
 
+- [Agent Brennan GEO Exchange](https://agent-brennan-mcp.onrender.com/platform?view=exchange) - Free browser-based news dashboard for AI search and GEO developments, linking to source publications.
 - [BrandVirality Blog](https://brandvirality.com/blog) - AI visibility strategies, GEO tactics, and industry analysis.
 - [Search Engine Land](https://searchengineland.com) - SEO industry news with growing AI search coverage.
 - [SEO by the Fireside](https://seobythefireside.com) - Weekly SEO newsletter covering AI search developments.
