@@ -149,6 +149,7 @@
 
 ## Monitoring & Analytics
 
+- [Am I the Answer](https://amitheanswer.com) - Checks whether ChatGPT, Perplexity, Google AI Overviews and Claude name a local business for the questions its customers ask, and shows which competitors are recommended instead.
 - [Google Search Console](https://search.google.com/search-console) - Monitor your site's presence in Google Search, including AI Overviews.
 - [Google Analytics 4](https://analytics.google.com) - Track traffic from AI-powered search sources.
 - [Perplexity Publisher Program](https://www.perplexity.ai) - Monitor and analyze your presence in Perplexity search.
