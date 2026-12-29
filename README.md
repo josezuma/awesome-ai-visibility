@@ -87,6 +87,7 @@
 - [Firecrawl](https://www.firecrawl.dev) - AI-ready web crawling API for LLM data pipelines.
 - [Apify](https://apify.com) - Web scraping and crawling platform with AI crawler support.
 - [Crawlee](https://crawlee.dev) - Python web scraping library optimized for AI data collection.
+- [AI Crawler Checker](https://www.promptmarketing.com/ai-crawler-checker/) - Free tool that checks whether a page's robots.txt and server allow AI crawlers from OpenAI, Anthropic and Perplexity.
 
 ## AI Crawler Datasets
 
